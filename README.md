@@ -4,6 +4,12 @@
 💻 Learning web development and AI — building small projects step by step
 🏆 Preparing for hackathons
 
+## 🚀 Featured Project
+### 🚌 [BITM BusTrack](https://github.com/ibrahim3662112-debug/bitm-bus-tracking)
+Campus bus tracking web & mobile PWA for BITM — live bus timings, stop ETAs, route map, driver portal and Head of Bus dashboard.
+Built with React, Vite, TypeScript and Tailwind CSS.
+👉 **Live app:** https://bitm-bus-tracking.vercel.app
+
 ## 🌱 Currently learning
 - HTML, CSS and JavaScript
 - Python and Machine Learning basics
