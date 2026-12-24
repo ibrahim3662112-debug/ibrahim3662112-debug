@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Md Ibrahim 👋
 
-<!--
-**ibrahim3662112-debug/ibrahim3662112-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE (AI) student at Ballari Institute of Technology & Management (BITM), Ballari
+💻 Learning web development and AI — building small projects step by step
+🏆 Preparing for hackathons
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- HTML, CSS and JavaScript
+- Python and Machine Learning basics
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 My goals
+- Build and publish small, useful web apps
+- Participate in hackathons and finish a complete project with my team
+- Keep learning by building — one project at a time
+
+## 🛠️ Tech I'm exploring
+`HTML` `CSS` `JavaScript` `Python` `Git` `GitHub`
+
+---
+⭐ Thanks for visiting my profile. More projects coming soon!
