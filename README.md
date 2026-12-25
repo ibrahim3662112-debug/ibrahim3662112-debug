@@ -13,17 +13,11 @@
 ## 👨‍💻 About Me
 - 🎓 CSE (AI) student at **Ballari Institute of Technology & Management (BITM)**, Ballari
 - 🚀 I build **real products for real campus problems** — not just tutorial projects
-- 🚌 Creator of **BITM BusTrack**, live on the web
 - 🏅 Participated in **IEEE Energy, Storage & Mobility Conclave 2026**, Vijayapura
 - 🏆 Preparing for hackathons — registered for **JioCoder Hackathon 2027**
 - 🤖 I build with AI pair programming (Antigravity, Copilot-style tools), then read, test and explain the code myself
 - 🌱 Currently learning: React, TypeScript, Python, Machine Learning basics
 - 💼 Open to: internships, hackathon teams, and student collaborations
-
-## 🚀 Featured Projects
-| Project | What it does | Tech | Live |
-|---|---|---|---|
-| [🚌 BITM BusTrack](https://github.com/ibrahim3662112-debug/bitm-bus-tracking) | Campus bus tracking PWA — live timings, stop ETAs, route map, driver portal, Head of Bus dashboard | React, Vite, TypeScript, Tailwind | [Open app](https://bitm-bus-tracking.vercel.app) |
 
 ## 🛠️ Tech Stack
 <div align="center">
