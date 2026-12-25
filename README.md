@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Md%20Ibrahim&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20(AI)%20Student%20%7C%20Web%20%26%20AI%20Builder%20%7C%20Hackathon%20Enthusiast&descAlignY=60&descSize=16" width="100%"/>
+# Md Ibrahim
+
+### CSE (AI) Student | Web & AI Builder | Hackathon Enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-ibrahim-49a84a283/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ibbraahiiim____/)
@@ -51,6 +53,5 @@
 - Email: ibrahim3662112@gmail.com
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 ⭐ Thanks for visiting — let's build something useful!
 </div>
